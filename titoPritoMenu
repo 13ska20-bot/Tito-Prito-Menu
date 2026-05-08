@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tito Prito - Menu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #fff8e6; }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Header -->
+    <header class="bg-yellow-600 text-white py-8 shadow-lg">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold">🍗 Tito Prito</h1>
+            <p class="text-lg mt-2 italic">Crispy, Juicy, & Delicious — The Best Fried Favorites in Town!</p>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <main class="container mx-auto px-4 py-12 max-w-4xl">
+        <!-- Category Navigation -->
+        <div class="flex flex-wrap justify-center gap-4 mb-10">
+            <button onclick="showCategory('all')" class="category-btn bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 rounded-full font-semibold transition">All Items</button>
+            <button onclick="showCategory('chicken')" class="category-btn bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 rounded-full font-semibold transition">Chicken</button>
+            <button onclick="showCategory('pork')" class="category-btn bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 rounded-full font-semibold transition">Pork</button>
+            <button onclick="showCategory('sides')" class="category-btn bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 rounded-full font-semibold transition">Sides & Extras</button>
+            <button onclick="showCategory('drinks')" class="category-btn bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 rounded-full font-semibold transition">Drinks</button>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Chicken Items -->
+            <div class="menu-item chicken bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Crispy Fried Chicken (1 pc)</h3>
+                <p class="text-gray-600 mt-1">Juicy chicken marinated in special spices, fried to golden perfection.</p>
+                <p class="text-right font-bold text-lg mt-3">₱85</p>
+            </div>
+            <div class="menu-item chicken bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Crispy Fried Chicken (2 pcs)</h3>
+                <p class="text-gray-600 mt-1">Perfect pair — same great taste, double the joy.</p>
+                <p class="text-right font-bold text-lg mt-3">₱150</p>
+            </div>
+            <div class="menu-item chicken bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Chicken Joy Bucket (6 pcs)</h3>
+                <p class="text-gray-600 mt-1">Great for sharing with family & friends.</p>
+                <p class="text-right font-bold text-lg mt-3">₱420</p>
+            </div>
+
+            <!-- Pork Items -->
+            <div class="menu-item pork bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Crispy Pork Chop</h3>
+                <p class="text-gray-600 mt-1">Tender pork chop coated in crispy batter, our bestseller!</p>
+                <p class="text-right font-bold text-lg mt-3">₱95</p>
+            </div>
+            <div class="menu-item pork bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Lechon Kawali</h3>
+                <p class="text-gray-600 mt-1">Crispy golden pork belly with savory garlic sauce.</p>
+                <p class="text-right font-bold text-lg mt-3">₱120</p>
+            </div>
+
+            <!-- Sides -->
+            <div class="menu-item sides bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Garlic Rice</h3>
+                <p class="text-gray-600 mt-1">Fragrant rice fried with fresh garlic and herbs.</p>
+                <p class="text-right font-bold text-lg mt-3">₱25</p>
+            </div>
+            <div class="menu-item sides bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">French Fries</h3>
+                <p class="text-gray-600 mt-1">Crispy salted fries — perfect side for any meal.</p>
+                <p class="text-right font-bold text-lg mt-3">₱40</p>
+            </div>
+            <div class="menu-item sides bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Coleslaw</h3>
+                <p class="text-gray-600 mt-1">Fresh cabbage & carrot mix with creamy dressing.</p>
+                <p class="text-right font-bold text-lg mt-3">₱30</p>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-item drinks bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Iced Tea</h3>
+                <p class="text-gray-600 mt-1">Sweet & refreshing — best paired with fried food.</p>
+                <p class="text-right font-bold text-lg mt-3">₱25</p>
+            </div>
+            <div class="menu-item drinks bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Soft Drinks (Coke / Sprite / Royal)</h3>
+                <p class="text-gray-600 mt-1">Chilled, 12oz bottle.</p>
+                <p class="text-right font-bold text-lg mt-3">₱30</p>
+            </div>
+            <div class="menu-item drinks bg-white rounded-xl shadow-md p-6 border-l-4 border-yellow-500">
+                <h3 class="text-xl font-bold text-yellow-700">Bottled Water</h3>
+                <p class="text-gray-600 mt-1">500ml pure drinking water.</p>
+                <p class="text-right font-bold text-lg mt-3">₱15</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-yellow-600 text-white text-center py-6 mt-12">
+        <p>📍 Located: Angeles City, Pampanga | 📞 Order: 0912 345 6789</p>
+        <p class="mt-2">&copy; 2026 Tito Prito — All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript for Filter -->
+    <script>
+        function showCategory(category) {
+            const items = document.querySelectorAll('.menu-item');
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
